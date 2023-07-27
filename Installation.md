@@ -31,6 +31,7 @@ pip install -r requirements.txt
 ```
 If you have an error with libindi (ubuntu 22.04), please use the commnd : 
 ```
+pip3 uninstall pyindi-client
 pip install --use-pep517 --upgrade git+https://github.com/indilib/pyindi-client.git#egg=pyindi-client
 ```
 ## For Windows
