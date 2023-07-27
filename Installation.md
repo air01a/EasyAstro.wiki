@@ -29,7 +29,10 @@ python -m venv .
 source bin/activate
 pip install -r requirements.txt
 ```
-
+If you have an error with libindi (ubuntu 22.04), please use the commnd : 
+```
+pip install --use-pep517 --upgrade git+https://github.com/indilib/pyindi-client.git#egg=pyindi-client
+```
 ## For Windows
 ```
 git clone https://github.com/air01a/EasyAstro.git
